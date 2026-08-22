@@ -1,5 +1,7 @@
 <samp>
 
+<img align="right" height="180" src="https://tenor.com/i0Yh9Q5wtQQ.gif" />
+
 Lilian Almeida
 
 interests :=
